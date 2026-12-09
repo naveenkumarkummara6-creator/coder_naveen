@@ -12,6 +12,7 @@
 | [0137-single-number-ii](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0137-single-number-ii/) | Medium |
 | [0204-count-primes](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0204-count-primes/) | Medium |
 | [0215-kth-largest-element-in-an-array](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
+| [0217-contains-duplicate](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0217-contains-duplicate/) | Easy |
 | [0260-single-number-iii](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0260-single-number-iii/) | Medium |
 | [2447-number-of-subarrays-with-gcd-equal-to-k](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/2447-number-of-subarrays-with-gcd-equal-to-k/) | Medium |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/2521-distinct-prime-factors-of-product-of-array/) | Medium |
@@ -24,6 +25,7 @@
 | ------- | ------- |
 | [0001-two-sum](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0001-two-sum/) | Easy |
 | [0013-roman-to-integer](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0013-roman-to-integer/) | Easy |
+| [0217-contains-duplicate](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0217-contains-duplicate/) | Easy |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/2521-distinct-prime-factors-of-product-of-array/) | Medium |
 | [3483-unique-3-digit-even-numbers](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/3591-check-if-any-element-has-prime-frequency/) | Easy |
@@ -73,6 +75,7 @@
 | ------- | ------- |
 | [0075-sort-colors](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0075-sort-colors/) | Medium |
 | [0215-kth-largest-element-in-an-array](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
+| [0217-contains-duplicate](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0217-contains-duplicate/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
