@@ -12,6 +12,7 @@
 | [0137-single-number-ii](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0137-single-number-ii/) | Medium |
 | [0204-count-primes](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0204-count-primes/) | Medium |
 | [0260-single-number-iii](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0260-single-number-iii/) | Medium |
+| [2447-number-of-subarrays-with-gcd-equal-to-k](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/2447-number-of-subarrays-with-gcd-equal-to-k/) | Medium |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/2521-distinct-prime-factors-of-product-of-array/) | Medium |
 | [2614-prime-in-diagonal](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/2614-prime-in-diagonal/) | Easy |
 | [3233-find-the-count-of-numbers-which-are-not-special](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/3233-find-the-count-of-numbers-which-are-not-special/) | Medium |
@@ -44,6 +45,7 @@
 | [0507-perfect-number](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0507-perfect-number/) | Easy |
 | [1486-xor-operation-in-an-array](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/1486-xor-operation-in-an-array/) | Easy |
 | [1952-three-divisors](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/1952-three-divisors/) | Easy |
+| [2447-number-of-subarrays-with-gcd-equal-to-k](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/2447-number-of-subarrays-with-gcd-equal-to-k/) | Medium |
 | [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/2507-smallest-value-after-replacing-with-sum-of-prime-factors/) | Medium |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/2521-distinct-prime-factors-of-product-of-array/) | Medium |
 | [2614-prime-in-diagonal](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/2614-prime-in-diagonal/) | Easy |
@@ -120,6 +122,7 @@
 | ------- | ------- |
 | [0204-count-primes](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0204-count-primes/) | Medium |
 | [1952-three-divisors](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/1952-three-divisors/) | Easy |
+| [2447-number-of-subarrays-with-gcd-equal-to-k](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/2447-number-of-subarrays-with-gcd-equal-to-k/) | Medium |
 | [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/2507-smallest-value-after-replacing-with-sum-of-prime-factors/) | Medium |
 | [2521-distinct-prime-factors-of-product-of-array](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/2521-distinct-prime-factors-of-product-of-array/) | Medium |
 | [2614-prime-in-diagonal](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/2614-prime-in-diagonal/) | Easy |
