@@ -5,6 +5,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0001-two-sum/) | Easy |
+| [0011-container-with-most-water](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0011-container-with-most-water/) | Medium |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0075-sort-colors](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0075-sort-colors/) | Medium |
 | [0078-subsets](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0078-subsets/) | Medium |
@@ -68,6 +69,7 @@
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0011-container-with-most-water](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0011-container-with-most-water/) | Medium |
 | [0075-sort-colors](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0075-sort-colors/) | Medium |
 | [0344-reverse-string](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0344-reverse-string/) | Easy |
 ## Sorting
@@ -199,4 +201,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0011-container-with-most-water](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0011-container-with-most-water/) | Medium |
 <!---LeetCode Topics End-->
