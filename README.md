@@ -38,6 +38,7 @@
 | [0007-reverse-integer](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0007-reverse-integer/) | Medium |
 | [0009-palindrome-number](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0009-palindrome-number/) | Easy |
 | [0013-roman-to-integer](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0013-roman-to-integer/) | Easy |
+| [0029-divide-two-integers](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0029-divide-two-integers/) | Medium |
 | [0060-permutation-sequence](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0060-permutation-sequence/) | Hard |
 | [0067-add-binary](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0067-add-binary/) | Easy |
 | [0204-count-primes](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0204-count-primes/) | Medium |
@@ -73,6 +74,7 @@
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0029-divide-two-integers](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0029-divide-two-integers/) | Medium |
 | [0067-add-binary](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0067-add-binary/) | Easy |
 | [0078-subsets](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0078-subsets/) | Medium |
 | [0136-single-number](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0136-single-number/) | Easy |
