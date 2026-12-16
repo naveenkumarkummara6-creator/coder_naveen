@@ -21,6 +21,7 @@
 | [3233-find-the-count-of-numbers-which-are-not-special](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/3233-find-the-count-of-numbers-which-are-not-special/) | Medium |
 | [3483-unique-3-digit-even-numbers](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/3591-check-if-any-element-has-prime-frequency/) | Easy |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -124,6 +125,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0338-counting-bits](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0338-counting-bits/) | Easy |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
