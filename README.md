@@ -21,6 +21,7 @@
 | [3233-find-the-count-of-numbers-which-are-not-special](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/3233-find-the-count-of-numbers-which-are-not-special/) | Medium |
 | [3483-unique-3-digit-even-numbers](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/3591-check-if-any-element-has-prime-frequency/) | Easy |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -59,6 +60,7 @@
 | [3233-find-the-count-of-numbers-which-are-not-special](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/3233-find-the-count-of-numbers-which-are-not-special/) | Medium |
 | [3370-smallest-number-with-all-set-bits](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/3370-smallest-number-with-all-set-bits/) | Easy |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/3591-check-if-any-element-has-prime-frequency/) | Easy |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3870-count-commas-in-range](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/3870-count-commas-in-range/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
@@ -79,6 +81,7 @@
 | [0075-sort-colors](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0075-sort-colors/) | Medium |
 | [0215-kth-largest-element-in-an-array](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0217-contains-duplicate](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0217-contains-duplicate/) | Easy |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -207,4 +210,5 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0011-container-with-most-water/) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 <!---LeetCode Topics End-->
