@@ -37,6 +37,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
+| [0069-sqrtx](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0069-sqrtx/) | Easy |
 | [0278-first-bad-version](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0278-first-bad-version/) | Easy |
 ## Math
 | Problem Name | Difficulty |
@@ -48,6 +49,7 @@
 | [0029-divide-two-integers](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0029-divide-two-integers/) | Medium |
 | [0060-permutation-sequence](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0060-permutation-sequence/) | Hard |
 | [0067-add-binary](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0067-add-binary/) | Easy |
+| [0069-sqrtx](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0069-sqrtx/) | Easy |
 | [0204-count-primes](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0204-count-primes/) | Medium |
 | [0231-power-of-two](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0231-power-of-two/) | Easy |
 | [0412-fizz-buzz](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0412-fizz-buzz/) | Easy |
@@ -222,4 +224,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0020-valid-parentheses/) | Easy |
+## Newton's Method
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0069-sqrtx](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0069-sqrtx/) | Easy |
 <!---LeetCode Topics End-->
