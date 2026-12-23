@@ -107,6 +107,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0013-roman-to-integer](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0013-roman-to-integer/) | Easy |
+| [0020-valid-parentheses](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0020-valid-parentheses/) | Easy |
 | [0067-add-binary](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0067-add-binary/) | Easy |
 | [0344-reverse-string](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0344-reverse-string/) | Easy |
 | [0412-fizz-buzz](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0412-fizz-buzz/) | Easy |
@@ -213,4 +214,12 @@
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0011-container-with-most-water/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0020-valid-parentheses](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0020-valid-parentheses/) | Easy |
+## Bracket Sequences
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0020-valid-parentheses](https://github.com/naveenkumarkummara6-creator/coder_naveen/tree/main/0020-valid-parentheses/) | Easy |
 <!---LeetCode Topics End-->
